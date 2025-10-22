@@ -11,5 +11,6 @@ Git is a distrbuted version control system.
 Git is free software sistrbuted under the GPL.
 Git is a mutable index called stage.
 
-Git tracks changes.
+Git tracks changes of files.
+
 
